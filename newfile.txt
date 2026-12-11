@@ -1,1 +1,7 @@
+Hello, Git and GitHub!
 
+My name is Tahseen, and I am currently enrolled in the AI Native Business Intelligence program at Per Scholas.
+
+This hands-on activity helps me understand version control, create repositories, commit changes, and upload files to GitHub.
+
+I look forward to applying these skills to future data analytics and data science projects.
